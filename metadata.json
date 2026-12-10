@@ -1,0 +1,8 @@
+{
+  "name": "Foldable Birthday Card Maker",
+  "description": "100% vector printable 2-page duplex foldable birthday card maker with Ink Saver free theme and three Pro stationery themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
