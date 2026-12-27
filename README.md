@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Foldable Birthday Card Maker
 
 Create a crisp, ready-to-fold 2-page birthday card right in your browser—no design software or blurry screenshots required. **Foldable Birthday Card Maker** lets you personalize the cover greeting, recipient name, optional milestone age badge, and either a printed birthday message or a dedicated handwritten interior, then export a 100% vector 2-page PDF formatted for effortless double-sided printing and a single clean fold.
